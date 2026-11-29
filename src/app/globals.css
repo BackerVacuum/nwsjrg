@@ -1,0 +1,28 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a0b;
+  --bg-card: #0d0d10;
+  --border: #1a1a20;
+  --border-hover: #2a2a35;
+  --text: #d4d4d8;
+  --text-muted: #71717a;
+  --green: #22c55e;
+  --red: #ef4444;
+  --blue: #3b82f6;
+  --orange: #f97316;
+  --pink: #ec4899;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; font-size: 12px; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #27272a; border-radius: 2px; }
+@keyframes ping { 75%, 100% { transform: scale(2); opacity: 0; } }
+.animate-ping { animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite; }
+@keyframes pulse-border { 0%, 100% { border-color: #22c55e40; } 50% { border-color: #22c55e; } }
+.animate-pulse-border { animation: pulse-border 1.5s ease-in-out infinite; }
+@keyframes slide-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.animate-slide-up { animation: slide-up 0.2s ease-out; }
+.text-truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
